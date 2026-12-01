@@ -1,0 +1,2 @@
+import {parseDocument,mergeDocuments} from './data.js';
+self.onmessage=({data})=>{try{const docs=data.files.map(f=>parseDocument(f.text,f.name,data.source));self.postMessage({records:mergeDocuments(docs),demo:docs.every(d=>d.demo),timezones:[...new Set(docs.map(d=>d.timezone))],skipped:docs.reduce((n,d)=>n+d.skipped,0),warnings:[...new Set(docs.flatMap(d=>d.warnings))]});}catch(error){self.postMessage({error:error.message});}};

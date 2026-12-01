@@ -1,0 +1,5 @@
+date,source,model,input_tokens,output_tokens,cache_read_tokens,cache_creation_tokens,provider_total_tokens,is_demo
+2026-01-06,codex,gpt-6-astra,10000,2000,6000,0,12000,true
+2026-01-07,codex,gpt-6-astra,18000,3000,12000,0,21000,true
+2026-02-14,claude,claude-sonnet-5-5,4000,3000,12000,1000,20000,true
+2026-11-18,claude,claude-sonnet-5-5,50000,12000,85000,3000,150000,true
